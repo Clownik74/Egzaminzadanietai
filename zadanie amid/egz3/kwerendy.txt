@@ -1,0 +1,8 @@
+SELECT `id_zadania`,`zadanie`,`data` FROM `zadania`;
+
+INSERT INTO `zadania VALUES ('','spotkanie firmowe','2024-05-10','1')
+
+DELETE FROM zadania WHERE `zadania`.`id_zadania` = 2;
+
+SELECT o.imie, o.nazwisko, o.telefon, z.zadanie, z.data FROM osoby AS o INNER JOIN zadania AS z ON o.id_osoba = z.osoba_id;
+
